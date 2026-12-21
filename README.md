@@ -6,7 +6,7 @@ This site presents Karen from Finance’s campaign for the 2026 Swirly Awards.
 
 ## Quick start
 
-Open [index.html](index.html) in a browser with JavaScript enabled. Check that the campaign page appears after the bundle loads.
+Download the repository and extract the ZIP. Open the local `index.html` file in a browser with JavaScript enabled. Allow internet access for the React scripts. Check that the campaign page appears after the bundle loads.
 
 ## Features
 
