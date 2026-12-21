@@ -1,0 +1,16 @@
+# Vote Karen
+
+This site presents Karen from Finance’s campaign for the 2026 Swirly Awards.
+
+## Quick start
+
+Open [index.html](index.html) in a browser with JavaScript enabled. Check that the campaign page appears after the bundle loads.
+
+## Features
+
+- **Candidate.** Read **About Karen**.
+- **Nomination.** Find the **Nominate Karen** action.
+
+## Usage notes
+
+Verify the nomination destination and deadline before sharing the page. The repository also contains [Vote Karen.html](Vote%20Karen.html).
